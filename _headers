@@ -1,0 +1,8 @@
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; frame-src 'none'; form-action 'self'; script-src 'self' 'sha256-TA3WJ7G26Qk504duAV6U6kkyPfcbl2u+NwXYY4XsrPQ=' 'sha256-Gj2mG19255/O+W0DovWMBcnB54jVhV1Y7i2mUzLCY+w=' 'sha256-69fwYHAwwIxwMwc7hKLJwPuZKSZAdqD/hmuSNalo9Lg='; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+  Cross-Origin-Opener-Policy: same-origin
